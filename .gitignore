@@ -1,0 +1,12 @@
+/target/
+ *.class
+*.jar
+bin/
+out/
+.vscode/
+.idea/
+dist-jar/
+dist-exe/
+dist-installer/
+dist.*
+/DataFileChange.iml
